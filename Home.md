@@ -1,6 +1,12 @@
+# Welcome
+
 Welcome to the pathway-technologies.github.io wiki!
 
+This project holds the source code for the Pathway Technologies website.
+
 The Pathway Technologies website is written using Jekyll and hosted on GitHub.
+
+The website URL is https://pathway-technologies.github.io/
 
 # Useful Links
 
