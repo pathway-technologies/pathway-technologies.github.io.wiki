@@ -1,3 +1,7 @@
+# Development Environment
+
+Development is best done in a Ubuntu environment. Follow the instructions at https://jekyllrb.com/docs/ to install the required tools.
+
 # Updating the Website
 
 1. Make the changes locally.
