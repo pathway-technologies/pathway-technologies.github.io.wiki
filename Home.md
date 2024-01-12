@@ -8,3 +8,4 @@ The Pathway Technologies website is written using Jekyll and hosted on GitHub.
 
 - Jekyll main page: https://jekyllrb.com/
 - Jekyll GitHub page: https://github.com/jekyll/jekyll
+- The source code to the Jekyll website https://jekyllrb.com/ can be found in the `docs` folder at https://github.com/jekyll/jekyll/tree/master/docs
