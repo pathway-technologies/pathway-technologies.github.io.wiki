@@ -12,7 +12,7 @@ The website will be deployed to GitHub pages, requiring a modified development w
 # Updating the Website
 
 1. Make the changes locally.
-2. Build the modified website with `bundle exec jekyll build`
+2. Build the modified website with `bundle exec jekyll build --verbose`
 3. Test the modifications with `bundle exec jekyll serve`. This launches a local web server at http://localhost:4000
 4. Push the modifications to GitHub
 
